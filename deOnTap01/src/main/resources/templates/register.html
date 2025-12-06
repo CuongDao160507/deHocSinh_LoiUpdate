@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    Register:
+    <form action="/register/submit" method="post">
+        <p>
+            Username: <input type="text" name="username">
+        </p>
+        <p>
+            Password: <input type="text" name="password">
+        </p>
+        <p>
+            Role:
+            <select name="role">
+                <option value="USER" label="User"></option>
+                <option value="ADMIN" label="Admin"></option>
+            </select>
+            <button>Register</button>
+        </p>
+    </form>
+</body>
+</html>
